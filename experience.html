@@ -59,16 +59,70 @@
 						development projects that are more creative and skill based, and customer focussed work that is
 						more about problem solving, meeting targets and results orientated.</p>
 					<p>---</p>
-					<p>In customer facing work (which is private) I mainly worked in embedded software development
+					<p>In contracted customer facing work I mainly worked in embedded software development
 						and testing for ECUs. This has involved requirements derivation (from customer functional
 						expectations), code writing, HIL testing, and finally committing the finished work back to the
 						development trunk for the customer. Managing customer expectations, workloads with Jira, and
 						version management with SVN are some of the transferable, soft skills I picked up with this
 						work, whilst improving my embedded C programming ability and ability to write thorough unit
-						tests. </p>
+						tests.</p>
 					<p>Being able to develop both core and optional fucntionality, configure low-level driver
 						communication, debug by stepping through the Assembly code, verifying the functionality against
 						safety requirements were key skills that I learned whilst working on this project.</p>
+					<p>I was involved in pretty much all stages of the software development, the workflow is described in 
+						the table below.</p>
+                    <table style="width:100%">
+                        <tr>
+                            <th>Workflow stage</th>
+                            <th>Description</th>
+                            <th>Involvement</th>
+                        </tr>
+                        <tr>
+                            <td>Customer spec</td>
+                            <td>Retrieving customer specification</td>
+                            <td>Involved in meetings discussing product customer requirements, discussing feasibility and relation to similarity to previous deliveries that could be used as a framework.</td>
+                        </tr>
+                        <tr>
+                            <td>IO/hardware specification</td>
+                            <td>Hardware decision making based upon the customer spec, from microcontroller decision to Pin/out configuration</td>
+                            <td>I had limited involvement with the final decision of hardware but I did spend time researching and comparing different microcontrollers for use. I also spent some time mapping out pins when a newer microcontroller was decided upon and configuring clocks (multiplexers/dividers) for specific timers.</td>
+                        </tr>
+                        <tr>
+                            <td>Requirements derivation</td>
+                            <td>Dividing the project into application tasks and deriving functional, non-functional, and technical safety requirements</td>
+                            <td>I was involved in writing requirement documents from customer application specification, creating specific, quantifiable, requirements to written software needs to achieve. Tagging the individual requirements with descriptive tags that can be used in the code. Creating parameters to modify and calibrate the specific function settings. Confirming requirements with customer.</td>
+                        </tr>
+                        <tr>
+                            <td>Software planning</td>
+                            <td>Planning software development word, delegating tasks</td>
+                            <td>Listing tasks in Jira. I was not involved in deciding workflow or the release schedule but I did offer rough timescales for tasks when deciding work orders.</td>
+                        </tr>
+                        <tr>
+                            <td>Software development</td>
+                            <td>Function writing</td>
+                            <td>My primary task. Writing new functionality, reviewing older functionality and bug fixing as software is tested. Code was written to specific ISO standards and adhered to a coding style guideline. MISRA C code primarily, in an independent build environment, so configuring build-files (MAKEFILE) was also part of my role. Some other tasks involved memory management, communications protocols and automatic documentation generation.</td>
+                        </tr>
+                        <tr>
+                            <td>Software integration</td>
+                            <td>Integrating new functionality with established platform</td>
+                            <td>Ensuing functionality was integrated with existing code. Building executable and ensuring LINT warnings were addressed/suppressed. SOmetimes internal code reviews were required between myself and colleagues.</td>
+                        </tr>
+                        <tr>
+                            <td>Testing (HIL)</td>
+                            <td>Practical hardware testing on bench using simulated signals</td>
+                            <td>Testing added functionality on-bench using a simulator connected to sample hardware. Flashing program onto hardware, configuring calibrations and checking the response to different digital/analogue signals was a required task for any software produced.</td>
+                        </tr>
+                        <tr>
+                            <td>Verification & Validation</td>
+                            <td>Checking code has met requirements</td>
+                            <td>Documenting internal testing and using tools to check all written requirements are tagged in the code.</td>
+                        </tr>
+                        <tr>
+                            <td>Delivery</td>
+                            <td>Code version management and customer commit</td>
+                            <td>Committing code to customer version control server (SVN) and merging with specific variant trunk. Logging task complete status on JIRA, and notifying customer.</td>
+                        </tr>
+                    </table>
 					<p>---</p>
 					<p>In the R&D work I worked on a few different cybersecurity projects that vary in scope and
 						involvement.</p>
